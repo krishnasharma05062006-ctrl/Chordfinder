@@ -1,0 +1,8 @@
+body { background: #111; color: white; font-family: Arial; text-align: center; }
+.container { padding: 20px; }
+input { padding: 10px; width: 300px; border-radius: 8px; border: none; margin: 10px; background:#333; color:white; }
+.capo { margin: 20px; }
+.chord-grid { display: flex; flex-wrap: wrap; justify-content: center; gap: 20px; margin-top:20px; }
+.chord-box { background: #222; padding: 15px; border-radius: 10px; width: 120px; }
+.fretboard { display: grid; grid-template-columns: repeat(6, 1fr); gap: 5px; margin-top: 10px; }
+.fretboard div { background: #333; padding: 8px; border-radius: 4px; }
